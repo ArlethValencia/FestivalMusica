@@ -1,0 +1,5 @@
+// @use 'base/variables' as v; Se usa cuando quieres acceder a una variable con un as _ nombre de la variable
+// @forward 'base/normalize'; Se usa cuando quieres traerte TODO el contenido de una hoja de estilos
+
+@forward 'base';
+@forward 'layout';
